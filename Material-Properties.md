@@ -2,7 +2,7 @@ Every metal / tool part conbination has an effect called a Material Property. Ea
 
 Properties marked (CO) are duplicate properties but found on an different tool part, this allows you to get the perfect combination of effects for your tool.
 
-| Properties           | Description                                                                                                    | Material              | Part       | Core/Addon         |
+| Property           | Description                                                                                                    | Material              | Part       | Core/Addon         |
 |----------------------|----------------------------------------------------------------------------------------------------------------|-----------------------|------------|--------------------|
 | Abra                 | Chance, on hit, to make the hit mob teleport away.                                                             | Aluminum Brass        | Head       | Core               |
 | Adamant              | You are not hurt by explosions                                                                                 | Adamantite            | Rod        | Infinity Expansion |
