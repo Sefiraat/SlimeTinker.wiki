@@ -1,6 +1,6 @@
-Every metal / tool part conbination has an effect called a Material Property. Each property does different things in different circumstances. All of these are in the Slimefun Guide, under properties.
+Every metal / tool part conbination has an effect called a _**Trait**_. Each trait does different things in different circumstances. All of these are in the Slimefun Guide, under Traits. With 127 Traits available as at DEV-12 there is plenty to play around with!
 
-Properties marked (CO) are duplicate properties but found on an different tool part, this allows you to get the perfect combination of effects for your tool.
+Traits marked (CO) are duplicate properties but found on an different tool part, this allows you to get the perfect combination of effects for your tool.
 
 | Trait Name             | Trait Description                                                                                               | Material              | Part       | Core/Addon         |
 |------------------------|-----------------------------------------------------------------------------------------------------------------|-----------------------|------------|--------------------|
