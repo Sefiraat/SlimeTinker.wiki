@@ -13,10 +13,13 @@ SlimeTinker is a Slimefun4 addon that tries it's best to recreate the amazing Ti
 * Parts can be swapped out at will leaving the tool level/mods intact. Want to start with Copper to level faster THEN swap to Reinforced for 3x3? Go for it!
 * All effects/mods (when applicable) work with Vanilla Enchants. Damage, exp and durability modifications are all stackable and work nicely with each other.
 
-## Planned Features include:
-* Addition of molten metal types from Infinity Expansion, SimpleStorage, LiteXpansion and more
-* Armour pieces
+For a more detailed look, check out the video from Boomer_1 who runs through the basics of Tinker!
+[![Boomer shows off SlimeTinker](https://res.cloudinary.com/marcomontalbano/image/upload/v1626509062/video_to_markdown/images/youtube--gAUoxj-h26s-c05b58ac6eb4c4700831b2b3070cd403.jpg)](https://youtu.be/gAUoxj-h26s "Boomer shows off SlimeTinker")
 
+## Planned Features include:
+* Addition of molten metal types from even more addons!
+* Armour pieces
+* Additional tiers of smeltery that will allow for further automation. 
 ## Suggestions?
 SlimeTinker has a LOT of properties and effects and I simply do not have enough ideas to flesh out all of it. So I really would welcome any and all suggestions in the Slimefun Addon Community Discord (be sure to stick to the slimetinker channel!). If you have ideas, please use this [invite](https://discord.gg/J4KurMDCKU)
 
