@@ -1,4 +1,4 @@
-Every metal / tool part conbination has an effect called a Trait. Each trait does different things in different circumstances. All of these are in the Slimefun Guide, under Traits. With 130 armour Traits available as at the Armour Update there is plenty to play around with!
+Every metal / armour part conbination has an effect called a Trait. Each trait does different things in different circumstances. All of these are in the Slimefun Guide, under Traits. With 130 armour Traits available as at the Armour Update there is plenty to play around with!
 
 Traits marked (CO) are duplicate traits but found on an different armour part, this allows you to get the perfect combination of effects for your armour.
 
